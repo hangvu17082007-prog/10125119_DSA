@@ -30,14 +30,14 @@ Danh sách sau khi chen: 9 23 1 5
 Nhập số nhân viên: 2
 --- Nhân viên 1 ---
 Mã NV: 1
-Họ tên: đức
+Họ tên: hằng
 Năm sinh: 2007
 Phòng ban: it
 Lương cơ bản: 2000
 Thưởng: 200
 --- Nhân viên 2 ---
 Mã NV: 2
-Họ tên: hiển
+Họ tên: hoa
 Năm sinh: 2007
 Phòng ban: mkt
 Lương cơ bản: 2000
@@ -47,20 +47,20 @@ a. Tổng thực lĩnh tháng: 4400
 
 b. Nhân viên có lương cơ bản thấp nhất:
 Mã NV    Họ tên               Năm sinh Phòng ban    Lương CB   Thưởng     Thực lĩnh
-1        d?c                  2007   it           2000       200        2200
-2        hi?n                 2007   mkt          2000       200        2200
+1        hằng                  2007   it           2000       200        2200
+2        hoa                   2007   mkt          2000       200        2200
 
 c. Số nhân viên có thưởng >= 1200000: 0
 
 d. Danh sách theo phòng ban tăng dần, mã NV giảm dần:
 Mã NV    Họ tên               Năm sinh Phòng ban    Lương CB   Thưởng     Thực lĩnh
-1        d?c                  2007   it           2000       200        2200
-2        hi?n                 2007   mkt          2000       200        2200
+1        hằng                2007   it           2000       200        2200
+2        hoa                 2007   mkt          2000       200        2200
 
 e. Danh sách sau khi tăng lương 5%:
 Mã NV    Họ tên               Năm sinh Phòng ban    Lương CB   Thưởng     Thực lĩnh
-1        d?c                  2007   it           2100       200        2300
-2        hi?n                 2007   mkt          2100       200        2300
+1        hằng                2007   it           2100       200        2300
+2        hoa                 2007   mkt          2100       200        2300
 
 === Bài 3 ===
 Nhập n (0 <= n < 100): 5
